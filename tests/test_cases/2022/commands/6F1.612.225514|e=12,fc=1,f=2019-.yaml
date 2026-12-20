@@ -1,0 +1,17 @@
+command_id: 6F1.612.225514|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_AAT_PHYSICAL_RAW: 9.46
+  response: 612F1056255140B0A
+- expected_values:
+    Z4_AAT_PHYSICAL_RAW: 10.46
+  response: 612F1056255140B14
+- expected_values:
+    Z4_AAT_PHYSICAL_RAW: 14.96
+  response: 612F1056255140B41
+- expected_values:
+    Z4_AAT_PHYSICAL_RAW: 15.96
+  response: 612F1056255140B4B
+- expected_values:
+    Z4_AAT_PHYSICAL_RAW: 16.46
+  response: 612F1056255140B50

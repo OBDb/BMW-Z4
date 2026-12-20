@@ -1,0 +1,26 @@
+command_id: 6F1.612.224AD5|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_FUEL_T: 49.5
+  response: 612F104624AD582
+- expected_values:
+    Z4_FUEL_T: 51.75
+  response: 612F104624AD585
+- expected_values:
+    Z4_FUEL_T: 56.25
+  response: 612F104624AD58B
+- expected_values:
+    Z4_FUEL_T: 59.25
+  response: 612F104624AD58F
+- expected_values:
+    Z4_FUEL_T: 61.5
+  response: 612F104624AD592
+- expected_values:
+    Z4_FUEL_T: 62.25
+  response: 612F104624AD593
+- expected_values:
+    Z4_FUEL_T: 63.75
+  response: 612F104624AD595
+- expected_values:
+    Z4_FUEL_T: 64.5
+  response: 612F104624AD596

@@ -1,0 +1,26 @@
+command_id: 6F1.612.225891|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_CLU_MOTOR_TQ_ACT: 3.5
+  response: 612F1056258910007
+- expected_values:
+    Z4_CLU_MOTOR_TQ_ACT: 56
+  response: 612F1056258910070
+- expected_values:
+    Z4_CLU_MOTOR_TQ_ACT: 85.5
+  response: 612F10562589100AB
+- expected_values:
+    Z4_CLU_MOTOR_TQ_ACT: 94
+  response: 612F10562589100BC
+- expected_values:
+    Z4_CLU_MOTOR_TQ_ACT: 94.5
+  response: 612F10562589100BD
+- expected_values:
+    Z4_CLU_MOTOR_TQ_ACT: 128.5
+  response: 612F1056258910101
+- expected_values:
+    Z4_CLU_MOTOR_TQ_ACT: 191.5
+  response: 612F105625891017F
+- expected_values:
+    Z4_CLU_MOTOR_TQ_ACT: 252.5
+  response: 612F10562589101F9

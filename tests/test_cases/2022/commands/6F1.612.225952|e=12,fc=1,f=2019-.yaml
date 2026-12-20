@@ -1,0 +1,23 @@
+command_id: 6F1.612.225952|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_ACT_T: 18
+  response: 612F10462595249
+- expected_values:
+    Z4_ACT_T: 19
+  response: 612F1046259524A
+- expected_values:
+    Z4_ACT_T: 20
+  response: 612F1046259524B
+- expected_values:
+    Z4_ACT_T: 28
+  response: 612F10462595253
+- expected_values:
+    Z4_ACT_T: 40
+  response: 612F1046259525F
+- expected_values:
+    Z4_ACT_T: 44
+  response: 612F10462595263
+- expected_values:
+    Z4_ACT_T: 48
+  response: 612F10462595267

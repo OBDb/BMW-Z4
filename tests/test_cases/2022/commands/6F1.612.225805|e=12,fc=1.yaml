@@ -1,0 +1,23 @@
+command_id: 6F1.612.225805|e=12,fc=1
+test_cases:
+- expected_values:
+    Z4_ECT_DME: 89.95
+  response: 612F1056258050E2F
+- expected_values:
+    Z4_ECT_DME: 97.35
+  response: 612F1056258050E79
+- expected_values:
+    Z4_ECT_DME: 97.85
+  response: 612F1056258050E7E
+- expected_values:
+    Z4_ECT_DME: 98.15
+  response: 612F1056258050E81
+- expected_values:
+    Z4_ECT_DME: 98.65
+  response: 612F1056258050E86
+- expected_values:
+    Z4_ECT_DME: 102.95
+  response: 612F1056258050EB1
+- expected_values:
+    Z4_ECT_DME: 105.25
+  response: 612F1056258050EC8

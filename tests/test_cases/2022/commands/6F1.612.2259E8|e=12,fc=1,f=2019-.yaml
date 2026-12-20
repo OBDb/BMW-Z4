@@ -1,0 +1,26 @@
+command_id: 6F1.612.2259E8|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_MEDIUM_V_RAIL_P_SENS: 1.70166
+  response: 612F1056259E815C8
+- expected_values:
+    Z4_MEDIUM_V_RAIL_P_SENS: 1.91162
+  response: 612F1056259E81878
+- expected_values:
+    Z4_MEDIUM_V_RAIL_P_SENS: 2.45728
+  response: 612F1056259E81F74
+- expected_values:
+    Z4_MEDIUM_V_RAIL_P_SENS: 3.26294
+  response: 612F1056259E829C4
+- expected_values:
+    Z4_MEDIUM_V_RAIL_P_SENS: 3.68042
+  response: 612F1056259E82F1C
+- expected_values:
+    Z4_MEDIUM_V_RAIL_P_SENS: 3.91357
+  response: 612F1056259E83218
+- expected_values:
+    Z4_MEDIUM_V_RAIL_P_SENS: 3.95142
+  response: 612F1056259E83294
+- expected_values:
+    Z4_MEDIUM_V_RAIL_P_SENS: 4.00391
+  response: 612F1056259E83340

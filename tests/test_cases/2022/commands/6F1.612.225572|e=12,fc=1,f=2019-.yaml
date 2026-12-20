@@ -1,0 +1,29 @@
+command_id: 6F1.612.225572|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_ADDITIONAL_ENERGY_STORAGE: -4.4
+  response: 612F1056255727FA7
+- expected_values:
+    Z4_ADDITIONAL_ENERGY_STORAGE: -2.5
+  response: 612F1056255727FCD
+- expected_values:
+    Z4_ADDITIONAL_ENERGY_STORAGE: -1.95
+  response: 612F1056255727FD8
+- expected_values:
+    Z4_ADDITIONAL_ENERGY_STORAGE: -1.15
+  response: 612F1056255727FE8
+- expected_values:
+    Z4_ADDITIONAL_ENERGY_STORAGE: -0.9
+  response: 612F1056255727FED
+- expected_values:
+    Z4_ADDITIONAL_ENERGY_STORAGE: -0.1
+  response: 612F1056255727FFD
+- expected_values:
+    Z4_ADDITIONAL_ENERGY_STORAGE: 2.45
+  response: 612F1056255728030
+- expected_values:
+    Z4_ADDITIONAL_ENERGY_STORAGE: 3.4
+  response: 612F1056255728043
+- expected_values:
+    Z4_ADDITIONAL_ENERGY_STORAGE: 8.25
+  response: 612F10562557280A4

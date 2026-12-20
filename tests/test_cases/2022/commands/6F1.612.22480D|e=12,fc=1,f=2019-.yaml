@@ -1,0 +1,29 @@
+command_id: 6F1.612.22480D|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_ROAD_SLOPE: -1.05
+  response: 612F10562480D04EB
+- expected_values:
+    Z4_ROAD_SLOPE: -0.8
+  response: 612F10562480D04F0
+- expected_values:
+    Z4_ROAD_SLOPE: -0.55
+  response: 612F10562480D04F5
+- expected_values:
+    Z4_ROAD_SLOPE: -0.4
+  response: 612F10562480D04F8
+- expected_values:
+    Z4_ROAD_SLOPE: -0.35
+  response: 612F10562480D04F9
+- expected_values:
+    Z4_ROAD_SLOPE: 0.1
+  response: 612F10562480D0502
+- expected_values:
+    Z4_ROAD_SLOPE: 0.25
+  response: 612F10562480D0505
+- expected_values:
+    Z4_ROAD_SLOPE: 0.3
+  response: 612F10562480D0506
+- expected_values:
+    Z4_ROAD_SLOPE: 0.35
+  response: 612F10562480D0507

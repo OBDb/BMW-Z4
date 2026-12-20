@@ -1,0 +1,29 @@
+command_id: 6F1.612.224422|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_OIL_P_REGULATOR_I: 0.00171
+  response: 612F1056244220038
+- expected_values:
+    Z4_OIL_P_REGULATOR_I: 0.01321
+  response: 612F10562442201B1
+- expected_values:
+    Z4_OIL_P_REGULATOR_I: 0.02106
+  response: 612F10562442202B2
+- expected_values:
+    Z4_OIL_P_REGULATOR_I: 0.0629
+  response: 612F105624422080D
+- expected_values:
+    Z4_OIL_P_REGULATOR_I: 0.13446
+  response: 612F1056244221136
+- expected_values:
+    Z4_OIL_P_REGULATOR_I: -0.02258
+  response: 612F105624422FD1C
+- expected_values:
+    Z4_OIL_P_REGULATOR_I: -0.0195
+  response: 612F105624422FD81
+- expected_values:
+    Z4_OIL_P_REGULATOR_I: -0.01401
+  response: 612F105624422FE35
+- expected_values:
+    Z4_OIL_P_REGULATOR_I: -0.01099
+  response: 612F105624422FE98

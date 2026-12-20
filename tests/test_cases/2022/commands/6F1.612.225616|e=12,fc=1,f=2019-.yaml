@@ -1,0 +1,29 @@
+command_id: 6F1.612.225616|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_T_DIFF_RESPECTIVE: 0.04
+  response: 612F1056256160004
+- expected_values:
+    Z4_T_DIFF_RESPECTIVE: -15.99
+  response: 612F105625616F9C1
+- expected_values:
+    Z4_T_DIFF_RESPECTIVE: -14.32
+  response: 612F105625616FA68
+- expected_values:
+    Z4_T_DIFF_RESPECTIVE: -9.19
+  response: 612F105625616FC69
+- expected_values:
+    Z4_T_DIFF_RESPECTIVE: -6.04
+  response: 612F105625616FDA4
+- expected_values:
+    Z4_T_DIFF_RESPECTIVE: -3.54
+  response: 612F105625616FE9E
+- expected_values:
+    Z4_T_DIFF_RESPECTIVE: -1.06
+  response: 612F105625616FF96
+- expected_values:
+    Z4_T_DIFF_RESPECTIVE: -0.75
+  response: 612F105625616FFB5
+- expected_values:
+    Z4_T_DIFF_RESPECTIVE: -0.19
+  response: 612F105625616FFED

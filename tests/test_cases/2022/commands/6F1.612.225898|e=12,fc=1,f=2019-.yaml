@@ -1,0 +1,20 @@
+command_id: 6F1.612.225898|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_MACHINE_TGT_V: 14.923
+  response: 612F1056258983A4B
+- expected_values:
+    Z4_MACHINE_TGT_V: 14.924
+  response: 612F1056258983A4C
+- expected_values:
+    Z4_MACHINE_TGT_V: 14.925
+  response: 612F1056258983A4D
+- expected_values:
+    Z4_MACHINE_TGT_V: 14.944
+  response: 612F1056258983A60
+- expected_values:
+    Z4_MACHINE_TGT_V: 14.946
+  response: 612F1056258983A62
+- expected_values:
+    Z4_MACHINE_TGT_V: 14.948
+  response: 612F1056258983A64

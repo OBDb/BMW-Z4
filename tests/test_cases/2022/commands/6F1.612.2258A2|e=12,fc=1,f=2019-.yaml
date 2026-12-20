@@ -1,0 +1,26 @@
+command_id: 6F1.612.2258A2|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_ACT_VVT_ECCENTRIC: 25.1
+  response: 612F1056258A200FB
+- expected_values:
+    Z4_ACT_VVT_ECCENTRIC: 27.7
+  response: 612F1056258A20115
+- expected_values:
+    Z4_ACT_VVT_ECCENTRIC: 57.4
+  response: 612F1056258A2023E
+- expected_values:
+    Z4_ACT_VVT_ECCENTRIC: 88.7
+  response: 612F1056258A20377
+- expected_values:
+    Z4_ACT_VVT_ECCENTRIC: 124.7
+  response: 612F1056258A204DF
+- expected_values:
+    Z4_ACT_VVT_ECCENTRIC: 134.7
+  response: 612F1056258A20543
+- expected_values:
+    Z4_ACT_VVT_ECCENTRIC: 149
+  response: 612F1056258A205D2
+- expected_values:
+    Z4_ACT_VVT_ECCENTRIC: 175.9
+  response: 612F1056258A206DF

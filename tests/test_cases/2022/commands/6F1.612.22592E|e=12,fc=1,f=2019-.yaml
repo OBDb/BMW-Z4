@@ -1,0 +1,5 @@
+command_id: 6F1.612.22592E|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_ENG_STOP_POS: 349.49707
+  response: 612F10562592E3E22

@@ -1,0 +1,29 @@
+command_id: 6F1.612.224523|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_TGT_HOMOGENEOUS_FUEL_2: 0
+  response: 612F1056245230000
+- expected_values:
+    Z4_TGT_HOMOGENEOUS_FUEL_2: 5.9124
+  response: 612F1056245230117
+- expected_values:
+    Z4_TGT_HOMOGENEOUS_FUEL_2: 11.37979
+  response: 612F1056245230219
+- expected_values:
+    Z4_TGT_HOMOGENEOUS_FUEL_2: 12.65127
+  response: 612F1056245230255
+- expected_values:
+    Z4_TGT_HOMOGENEOUS_FUEL_2: 24.94229
+  response: 612F1056245230499
+- expected_values:
+    Z4_TGT_HOMOGENEOUS_FUEL_2: 27.57002
+  response: 612F1056245230515
+- expected_values:
+    Z4_TGT_HOMOGENEOUS_FUEL_2: 28.29053
+  response: 612F1056245230537
+- expected_values:
+    Z4_TGT_HOMOGENEOUS_FUEL_2: 29.94346
+  response: 612F1056245230585
+- expected_values:
+    Z4_TGT_HOMOGENEOUS_FUEL_2: 41.81064
+  response: 612F10562452307B5

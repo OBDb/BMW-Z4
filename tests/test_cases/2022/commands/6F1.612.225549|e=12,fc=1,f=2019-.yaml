@@ -1,0 +1,17 @@
+command_id: 6F1.612.225549|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_ADDITIONAL_ENERGY_V: 2.972
+  response: 612F1056255490B9C
+- expected_values:
+    Z4_ADDITIONAL_ENERGY_V: 2.973
+  response: 612F1056255490B9D
+- expected_values:
+    Z4_ADDITIONAL_ENERGY_V: 2.974
+  response: 612F1056255490B9E
+- expected_values:
+    Z4_ADDITIONAL_ENERGY_V: 2.975
+  response: 612F1056255490B9F
+- expected_values:
+    Z4_ADDITIONAL_ENERGY_V: 2.976
+  response: 612F1056255490BA0

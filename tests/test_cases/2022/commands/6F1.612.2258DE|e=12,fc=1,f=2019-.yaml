@@ -1,0 +1,23 @@
+command_id: 6F1.612.2258DE|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_V_P_SENS_BEFORE: 1.06934
+  response: 612F1056258DE00DB
+- expected_values:
+    Z4_V_P_SENS_BEFORE: 1.07422
+  response: 612F1056258DE00DC
+- expected_values:
+    Z4_V_P_SENS_BEFORE: 1.08398
+  response: 612F1056258DE00DE
+- expected_values:
+    Z4_V_P_SENS_BEFORE: 1.11816
+  response: 612F1056258DE00E5
+- expected_values:
+    Z4_V_P_SENS_BEFORE: 1.17676
+  response: 612F1056258DE00F1
+- expected_values:
+    Z4_V_P_SENS_BEFORE: 1.19141
+  response: 612F1056258DE00F4
+- expected_values:
+    Z4_V_P_SENS_BEFORE: 1.40625
+  response: 612F1056258DE0120

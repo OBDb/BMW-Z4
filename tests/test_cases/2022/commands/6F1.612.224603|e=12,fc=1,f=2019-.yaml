@@ -1,0 +1,29 @@
+command_id: 6F1.612.224603|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_INT_VLV_LIFT_TGT: 0.476
+  response: 612F10562460301DC
+- expected_values:
+    Z4_INT_VLV_LIFT_TGT: 0.547
+  response: 612F1056246030223
+- expected_values:
+    Z4_INT_VLV_LIFT_TGT: 0.64
+  response: 612F1056246030280
+- expected_values:
+    Z4_INT_VLV_LIFT_TGT: 0.764
+  response: 612F10562460302FC
+- expected_values:
+    Z4_INT_VLV_LIFT_TGT: 0.814
+  response: 612F105624603032E
+- expected_values:
+    Z4_INT_VLV_LIFT_TGT: 2.088
+  response: 612F1056246030828
+- expected_values:
+    Z4_INT_VLV_LIFT_TGT: 5.589
+  response: 612F10562460315D5
+- expected_values:
+    Z4_INT_VLV_LIFT_TGT: 6.166
+  response: 612F1056246031816
+- expected_values:
+    Z4_INT_VLV_LIFT_TGT: 9.471
+  response: 612F10562460324FF

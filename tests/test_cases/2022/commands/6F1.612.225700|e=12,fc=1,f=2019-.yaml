@@ -1,0 +1,29 @@
+command_id: 6F1.612.225700|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_DES_TRANS_INPUT_TQ: 0
+  response: 612F1056257000000
+- expected_values:
+    Z4_DES_TRANS_INPUT_TQ: 67.8
+  response: 612F10562570002A6
+- expected_values:
+    Z4_DES_TRANS_INPUT_TQ: 72.3
+  response: 612F10562570002D3
+- expected_values:
+    Z4_DES_TRANS_INPUT_TQ: 74.3
+  response: 612F10562570002E7
+- expected_values:
+    Z4_DES_TRANS_INPUT_TQ: 85.2
+  response: 612F1056257000354
+- expected_values:
+    Z4_DES_TRANS_INPUT_TQ: 94.2
+  response: 612F10562570003AE
+- expected_values:
+    Z4_DES_TRANS_INPUT_TQ: 168.3
+  response: 612F1056257000693
+- expected_values:
+    Z4_DES_TRANS_INPUT_TQ: 208.3
+  response: 612F1056257000823
+- expected_values:
+    Z4_DES_TRANS_INPUT_TQ: -27.5
+  response: 612F105625700FEED

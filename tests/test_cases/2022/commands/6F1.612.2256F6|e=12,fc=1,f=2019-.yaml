@@ -1,0 +1,20 @@
+command_id: 6F1.612.2256F6|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_CELL_V_CELL_5: 2.457
+  response: 612F1056256F60999
+- expected_values:
+    Z4_CELL_V_CELL_5: 2.476
+  response: 612F1056256F609AC
+- expected_values:
+    Z4_CELL_V_CELL_5: 2.477
+  response: 612F1056256F609AD
+- expected_values:
+    Z4_CELL_V_CELL_5: 2.478
+  response: 612F1056256F609AE
+- expected_values:
+    Z4_CELL_V_CELL_5: 2.479
+  response: 612F1056256F609AF
+- expected_values:
+    Z4_CELL_V_CELL_5: 2.48
+  response: 612F1056256F609B0

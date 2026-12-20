@@ -1,0 +1,26 @@
+command_id: 6F1.612.225890|e=12,fc=1
+test_cases:
+- expected_values:
+    Z4_COOLANT_OUTLET: 21.75
+  response: 612F1046258905D
+- expected_values:
+    Z4_COOLANT_OUTLET: 22.5
+  response: 612F1046258905E
+- expected_values:
+    Z4_COOLANT_OUTLET: 23.25
+  response: 612F1046258905F
+- expected_values:
+    Z4_COOLANT_OUTLET: 24
+  response: 612F10462589060
+- expected_values:
+    Z4_COOLANT_OUTLET: 56.25
+  response: 612F1046258908B
+- expected_values:
+    Z4_COOLANT_OUTLET: 67.5
+  response: 612F1046258909A
+- expected_values:
+    Z4_COOLANT_OUTLET: 76.5
+  response: 612F104625890A6
+- expected_values:
+    Z4_COOLANT_OUTLET: 78
+  response: 612F104625890A8

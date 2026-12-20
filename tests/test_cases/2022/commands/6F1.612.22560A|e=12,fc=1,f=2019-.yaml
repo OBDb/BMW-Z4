@@ -1,0 +1,26 @@
+command_id: 6F1.612.22560A|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_T_ON_ELECTRONICS: 52
+  response: 612F10562560A0066
+- expected_values:
+    Z4_T_ON_ELECTRONICS: 53
+  response: 612F10562560A0067
+- expected_values:
+    Z4_T_ON_ELECTRONICS: 54
+  response: 612F10562560A0068
+- expected_values:
+    Z4_T_ON_ELECTRONICS: 56
+  response: 612F10562560A006A
+- expected_values:
+    Z4_T_ON_ELECTRONICS: 60
+  response: 612F10562560A006E
+- expected_values:
+    Z4_T_ON_ELECTRONICS: 65
+  response: 612F10562560A0073
+- expected_values:
+    Z4_T_ON_ELECTRONICS: 69
+  response: 612F10562560A0077
+- expected_values:
+    Z4_T_ON_ELECTRONICS: 72
+  response: 612F10562560A007A

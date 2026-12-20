@@ -1,0 +1,14 @@
+command_id: 6F1.612.22594F|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_ACT_SPD_12: 0
+  response: 612F10462594F00
+- expected_values:
+    Z4_ACT_SPD_12: 600
+  response: 612F10462594F1E
+- expected_values:
+    Z4_ACT_SPD_12: 700
+  response: 612F10462594F23
+- expected_values:
+    Z4_ACT_SPD_12: 860
+  response: 612F10462594F2B

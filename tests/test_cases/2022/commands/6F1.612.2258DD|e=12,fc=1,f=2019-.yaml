@@ -1,0 +1,26 @@
+command_id: 6F1.612.2258DD|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_BOOST_P_RAW: 99.83594
+  response: 612F1056258DD31EB
+- expected_values:
+    Z4_BOOST_P_RAW: 100.20312
+  response: 612F1056258DD321A
+- expected_values:
+    Z4_BOOST_P_RAW: 100.85938
+  response: 612F1056258DD326E
+- expected_values:
+    Z4_BOOST_P_RAW: 101.17969
+  response: 612F1056258DD3297
+- expected_values:
+    Z4_BOOST_P_RAW: 104.63281
+  response: 612F1056258DD3451
+- expected_values:
+    Z4_BOOST_P_RAW: 109.71875
+  response: 612F1056258DD36DC
+- expected_values:
+    Z4_BOOST_P_RAW: 110.58594
+  response: 612F1056258DD374B
+- expected_values:
+    Z4_BOOST_P_RAW: 128.70312
+  response: 612F1056258DD405A

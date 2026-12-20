@@ -1,0 +1,23 @@
+command_id: 6F1.612.224505|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_TGT_ANG_INT_CAM_TIM: -56.10156
+  response: 612F105624505E3F3
+- expected_values:
+    Z4_TGT_ANG_INT_CAM_TIM: -52.90625
+  response: 612F105624505E58C
+- expected_values:
+    Z4_TGT_ANG_INT_CAM_TIM: -51.30469
+  response: 612F105624505E659
+- expected_values:
+    Z4_TGT_ANG_INT_CAM_TIM: -44.90625
+  response: 612F105624505E98C
+- expected_values:
+    Z4_TGT_ANG_INT_CAM_TIM: -30.5
+  response: 612F105624505F0C0
+- expected_values:
+    Z4_TGT_ANG_INT_CAM_TIM: -13.70312
+  response: 612F105624505F926
+- expected_values:
+    Z4_TGT_ANG_INT_CAM_TIM: -11.30469
+  response: 612F105624505FA59

@@ -1,0 +1,29 @@
+command_id: 6F1.612.22553B|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_TGT_WHL_TQ_ACCEL: 137
+  response: 612F10562553B0089
+- expected_values:
+    Z4_TGT_WHL_TQ_ACCEL: 284
+  response: 612F10562553B011C
+- expected_values:
+    Z4_TGT_WHL_TQ_ACCEL: 298
+  response: 612F10562553B012A
+- expected_values:
+    Z4_TGT_WHL_TQ_ACCEL: 465
+  response: 612F10562553B01D1
+- expected_values:
+    Z4_TGT_WHL_TQ_ACCEL: 541
+  response: 612F10562553B021D
+- expected_values:
+    Z4_TGT_WHL_TQ_ACCEL: 907
+  response: 612F10562553B038B
+- expected_values:
+    Z4_TGT_WHL_TQ_ACCEL: 1261
+  response: 612F10562553B04ED
+- expected_values:
+    Z4_TGT_WHL_TQ_ACCEL: -76
+  response: 612F10562553BFFB4
+- expected_values:
+    Z4_TGT_WHL_TQ_ACCEL: -59
+  response: 612F10562553BFFC5

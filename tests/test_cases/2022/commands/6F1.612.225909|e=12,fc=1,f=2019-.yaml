@@ -1,0 +1,11 @@
+command_id: 6F1.612.225909|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_MIN_FROZEN_SUP_V: 14.3
+  response: 612F1046259098F
+- expected_values:
+    Z4_MIN_FROZEN_SUP_V: 14.5
+  response: 612F10462590991
+- expected_values:
+    Z4_MIN_FROZEN_SUP_V: 14.6
+  response: 612F10462590992

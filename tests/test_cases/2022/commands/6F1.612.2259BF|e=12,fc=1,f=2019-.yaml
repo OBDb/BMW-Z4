@@ -1,0 +1,5 @@
+command_id: 6F1.612.2259BF|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_INT_CAM_ANGULAR_OFFSET: -0.21973
+  response: 612F1056259BFFFF6

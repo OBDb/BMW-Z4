@@ -1,0 +1,26 @@
+command_id: 6F1.612.2257FB|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_INT_CAM_ADJUSTER_1: 35.65979
+  response: 612F1056257FB2DA5
+- expected_values:
+    Z4_INT_CAM_ADJUSTER_1: 36.4624
+  response: 612F1056257FB2EAC
+- expected_values:
+    Z4_INT_CAM_ADJUSTER_1: 38.83667
+  response: 612F1056257FB31B6
+- expected_values:
+    Z4_INT_CAM_ADJUSTER_1: 38.9679
+  response: 612F1056257FB31E1
+- expected_values:
+    Z4_INT_CAM_ADJUSTER_1: 39.20593
+  response: 612F1056257FB322F
+- expected_values:
+    Z4_INT_CAM_ADJUSTER_1: 39.70337
+  response: 612F1056257FB32D2
+- expected_values:
+    Z4_INT_CAM_ADJUSTER_1: 41.43066
+  response: 612F1056257FB3508
+- expected_values:
+    Z4_INT_CAM_ADJUSTER_1: 41.76331
+  response: 612F1056257FB3575

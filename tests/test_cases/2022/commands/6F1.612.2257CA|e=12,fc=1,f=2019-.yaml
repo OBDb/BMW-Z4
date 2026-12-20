@@ -1,0 +1,26 @@
+command_id: 6F1.612.2257CA|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_INT_MANIFOLD_P_P: 90.28125
+  response: 612F1056257CA5A48
+- expected_values:
+    Z4_INT_MANIFOLD_P_P: 90.5625
+  response: 612F1056257CA5A90
+- expected_values:
+    Z4_INT_MANIFOLD_P_P: 90.61719
+  response: 612F1056257CA5A9E
+- expected_values:
+    Z4_INT_MANIFOLD_P_P: 91.32031
+  response: 612F1056257CA5B52
+- expected_values:
+    Z4_INT_MANIFOLD_P_P: 106.24219
+  response: 612F1056257CA6A3E
+- expected_values:
+    Z4_INT_MANIFOLD_P_P: 113.75
+  response: 612F1056257CA71C0
+- expected_values:
+    Z4_INT_MANIFOLD_P_P: 127.96875
+  response: 612F1056257CA7FF8
+- expected_values:
+    Z4_INT_MANIFOLD_P_P: 143.19531
+  response: 612F1056257CA8F32

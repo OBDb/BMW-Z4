@@ -1,0 +1,17 @@
+command_id: 6F1.612.22594A|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_FUEL_TANK_LEVEL: 9
+  response: 612F10462594A12
+- expected_values:
+    Z4_FUEL_TANK_LEVEL: 11.5
+  response: 612F10462594A17
+- expected_values:
+    Z4_FUEL_TANK_LEVEL: 13
+  response: 612F10462594A1A
+- expected_values:
+    Z4_FUEL_TANK_LEVEL: 15
+  response: 612F10462594A1E
+- expected_values:
+    Z4_FUEL_TANK_LEVEL: 15.5
+  response: 612F10462594A1F

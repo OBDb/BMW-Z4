@@ -1,0 +1,23 @@
+command_id: 6F1.612.22562D|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_BASIC_ELECTRICAL: 26
+  response: 612F10562562D001A
+- expected_values:
+    Z4_BASIC_ELECTRICAL: 27
+  response: 612F10562562D001B
+- expected_values:
+    Z4_BASIC_ELECTRICAL: 29
+  response: 612F10562562D001D
+- expected_values:
+    Z4_BASIC_ELECTRICAL: 30
+  response: 612F10562562D001E
+- expected_values:
+    Z4_BASIC_ELECTRICAL: 34
+  response: 612F10562562D0022
+- expected_values:
+    Z4_BASIC_ELECTRICAL: 37
+  response: 612F10562562D0025
+- expected_values:
+    Z4_BASIC_ELECTRICAL: 39
+  response: 612F10562562D0027

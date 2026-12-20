@@ -1,0 +1,26 @@
+command_id: 6F1.612.2257B5|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_GEN_SPD: 3416
+  response: 612F1056257B50D58
+- expected_values:
+    Z4_GEN_SPD: 3772
+  response: 612F1056257B50EBC
+- expected_values:
+    Z4_GEN_SPD: 3947
+  response: 612F1056257B50F6B
+- expected_values:
+    Z4_GEN_SPD: 4179
+  response: 612F1056257B51053
+- expected_values:
+    Z4_GEN_SPD: 4206
+  response: 612F1056257B5106E
+- expected_values:
+    Z4_GEN_SPD: 4242
+  response: 612F1056257B51092
+- expected_values:
+    Z4_GEN_SPD: 5883
+  response: 612F1056257B516FB
+- expected_values:
+    Z4_GEN_SPD: 6218
+  response: 612F1056257B5184A

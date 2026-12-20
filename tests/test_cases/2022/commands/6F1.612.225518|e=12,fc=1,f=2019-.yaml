@@ -1,0 +1,14 @@
+command_id: 6F1.612.225518|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_MIN_RAW_IAT: 27.56
+  response: 612F1056255180BBF
+- expected_values:
+    Z4_MIN_RAW_IAT: 27.96
+  response: 612F1056255180BC3
+- expected_values:
+    Z4_MIN_RAW_IAT: 28.86
+  response: 612F1056255180BCC
+- expected_values:
+    Z4_MIN_RAW_IAT: 29.56
+  response: 612F1056255180BD3

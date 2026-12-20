@@ -1,0 +1,29 @@
+command_id: 6F1.612.225562|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_TGT_ECCENTRIC_ANG: 29.1
+  response: 612F1056255620123
+- expected_values:
+    Z4_TGT_ECCENTRIC_ANG: 34.6
+  response: 612F105625562015A
+- expected_values:
+    Z4_TGT_ECCENTRIC_ANG: 95.8
+  response: 612F10562556203BE
+- expected_values:
+    Z4_TGT_ECCENTRIC_ANG: 132.8
+  response: 612F1056255620530
+- expected_values:
+    Z4_TGT_ECCENTRIC_ANG: 178.6
+  response: 612F10562556206FA
+- expected_values:
+    Z4_TGT_ECCENTRIC_ANG: 196.4
+  response: 612F10562556207AC
+- expected_values:
+    Z4_TGT_ECCENTRIC_ANG: 228.8
+  response: 612F10562556208F0
+- expected_values:
+    Z4_TGT_ECCENTRIC_ANG: 239.7
+  response: 612F105625562095D
+- expected_values:
+    Z4_TGT_ECCENTRIC_ANG: 241.6
+  response: 612F1056255620970

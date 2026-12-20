@@ -1,0 +1,20 @@
+command_id: 6F1.612.22588B|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_TIME_SINCE_ENG: 206.15
+  response: 612F10562588B5087
+- expected_values:
+    Z4_TIME_SINCE_ENG: 263.04
+  response: 612F10562588B66C0
+- expected_values:
+    Z4_TIME_SINCE_ENG: 313.02
+  response: 612F10562588B7A46
+- expected_values:
+    Z4_TIME_SINCE_ENG: 413.92
+  response: 612F10562588BA1B0
+- expected_values:
+    Z4_TIME_SINCE_ENG: 550.96
+  response: 612F10562588BD738
+- expected_values:
+    Z4_TIME_SINCE_ENG: 655
+  response: 612F10562588BFFFF

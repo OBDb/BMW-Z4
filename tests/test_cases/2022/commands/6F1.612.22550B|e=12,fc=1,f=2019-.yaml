@@ -1,0 +1,23 @@
+command_id: 6F1.612.22550B|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_CURRENT_FUEL: 0.271
+  response: 612F10562550B152C
+- expected_values:
+    Z4_CURRENT_FUEL: 0.27445
+  response: 612F10562550B1571
+- expected_values:
+    Z4_CURRENT_FUEL: 0.27795
+  response: 612F10562550B15B7
+- expected_values:
+    Z4_CURRENT_FUEL: 0.28315
+  response: 612F10562550B161F
+- expected_values:
+    Z4_CURRENT_FUEL: 0.2901
+  response: 612F10562550B16AA
+- expected_values:
+    Z4_CURRENT_FUEL: 0.29875
+  response: 612F10562550B1757
+- expected_values:
+    Z4_CURRENT_FUEL: 0.30655
+  response: 612F10562550B17F3

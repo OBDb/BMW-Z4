@@ -1,0 +1,23 @@
+command_id: 6F1.612.2259A7|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_TERMINAL_V: 14.794
+  response: 612F1056259A739CA
+- expected_values:
+    Z4_TERMINAL_V: 14.798
+  response: 612F1056259A739CE
+- expected_values:
+    Z4_TERMINAL_V: 14.801
+  response: 612F1056259A739D1
+- expected_values:
+    Z4_TERMINAL_V: 14.803
+  response: 612F1056259A739D3
+- expected_values:
+    Z4_TERMINAL_V: 14.807
+  response: 612F1056259A739D7
+- expected_values:
+    Z4_TERMINAL_V: 14.809
+  response: 612F1056259A739D9
+- expected_values:
+    Z4_TERMINAL_V: 14.811
+  response: 612F1056259A739DB

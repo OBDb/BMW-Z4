@@ -1,0 +1,29 @@
+command_id: 6F1.612.224601|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_TGT_THROTTLE_VLV_ANG: 1.9516
+  response: 612F10562460104FF
+- expected_values:
+    Z4_TGT_THROTTLE_VLV_ANG: 2.80609
+  response: 612F105624601072F
+- expected_values:
+    Z4_TGT_THROTTLE_VLV_ANG: 3.1723
+  response: 612F105624601081F
+- expected_values:
+    Z4_TGT_THROTTLE_VLV_ANG: 3.58734
+  response: 612F105624601092F
+- expected_values:
+    Z4_TGT_THROTTLE_VLV_ANG: 4.24652
+  response: 612F1056246010ADF
+- expected_values:
+    Z4_TGT_THROTTLE_VLV_ANG: 5.71136
+  response: 612F1056246010E9F
+- expected_values:
+    Z4_TGT_THROTTLE_VLV_ANG: 8.32367
+  response: 612F105624601154F
+- expected_values:
+    Z4_TGT_THROTTLE_VLV_ANG: 10.05707
+  response: 612F10562460119BF
+- expected_values:
+    Z4_TGT_THROTTLE_VLV_ANG: 28.73383
+  response: 612F105624601498F

@@ -1,0 +1,14 @@
+command_id: 6F1.612.225927|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_ELEC_WASTEGATE_POS: 0
+  response: 612F10462592700
+- expected_values:
+    Z4_ELEC_WASTEGATE_POS: 4.29688
+  response: 612F1046259270B
+- expected_values:
+    Z4_ELEC_WASTEGATE_POS: 15.625
+  response: 612F10462592728
+- expected_values:
+    Z4_ELEC_WASTEGATE_POS: 17.96875
+  response: 612F1046259272E

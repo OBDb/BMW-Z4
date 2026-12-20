@@ -1,0 +1,17 @@
+command_id: 6F1.612.225817|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_AAT_12_2: -39.75
+  response: 612F1056258170B05
+- expected_values:
+    Z4_AAT_12_2: -39.75
+  response: 612F1056258170B0F
+- expected_values:
+    Z4_AAT_12_2: -39.75
+  response: 612F1056258170B19
+- expected_values:
+    Z4_AAT_12_2: -39.75
+  response: 612F1056258170B37
+- expected_values:
+    Z4_AAT_12_2: -39.75
+  response: 612F1056258170B4B

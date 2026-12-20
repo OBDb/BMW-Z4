@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258CB|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_TOT_THERMAL_LOAD_VVT: 0
+  response: 612F1056258CB0000
+- expected_values:
+    Z4_TOT_THERMAL_LOAD_VVT: 31
+  response: 612F1056258CB001F

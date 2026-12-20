@@ -1,0 +1,8 @@
+command_id: 6F1.612.22582B|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_TQ_CONS_CONV_VIA_CAN: 0.16327
+  response: 612F10562582B006B
+- expected_values:
+    Z4_TQ_CONS_CONV_VIA_CAN: 0.32654
+  response: 612F10562582B00D6

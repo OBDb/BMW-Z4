@@ -1,0 +1,17 @@
+command_id: 6F1.612.2258BB|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_VARIABLE_VLV_TIM_MOTOR_CURRENT: 0.23804
+  response: 612F1056258BB0027
+- expected_values:
+    Z4_VARIABLE_VLV_TIM_MOTOR_CURRENT: 0.36011
+  response: 612F1056258BB003B
+- expected_values:
+    Z4_VARIABLE_VLV_TIM_MOTOR_CURRENT: 0.8606
+  response: 612F1056258BB008D
+- expected_values:
+    Z4_VARIABLE_VLV_TIM_MOTOR_CURRENT: 1.44043
+  response: 612F1056258BB00EC
+- expected_values:
+    Z4_VARIABLE_VLV_TIM_MOTOR_CURRENT: 10.82153
+  response: 612F1056258BB06ED

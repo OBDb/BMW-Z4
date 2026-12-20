@@ -1,0 +1,7 @@
+command_id: 6F1.612.2259BD|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_INT_CAM_ANGULAR: 0.15381
+  response: |-
+    612F110076259BD0000
+    612F1210007FFFFFFFF

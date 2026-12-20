@@ -1,0 +1,11 @@
+command_id: 6F1.612.224AFB|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_AAT_3_19_DEGREES: 1.13068
+  response: 612F105624AFB02E5
+- expected_values:
+    Z4_AAT_3_19_DEGREES: 1.1322
+  response: 612F105624AFB02E6
+- expected_values:
+    Z4_AAT_3_19_DEGREES: 1.13373
+  response: 612F105624AFB02E7

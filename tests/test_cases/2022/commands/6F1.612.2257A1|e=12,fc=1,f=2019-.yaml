@@ -1,0 +1,26 @@
+command_id: 6F1.612.2257A1|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_TGT_AIR_MASS_FLOW: 28.5
+  response: 612F1056257A1011D
+- expected_values:
+    Z4_TGT_AIR_MASS_FLOW: 36.1
+  response: 612F1056257A10169
+- expected_values:
+    Z4_TGT_AIR_MASS_FLOW: 41.7
+  response: 612F1056257A101A1
+- expected_values:
+    Z4_TGT_AIR_MASS_FLOW: 50.8
+  response: 612F1056257A101FC
+- expected_values:
+    Z4_TGT_AIR_MASS_FLOW: 77.8
+  response: 612F1056257A1030A
+- expected_values:
+    Z4_TGT_AIR_MASS_FLOW: 82.2
+  response: 612F1056257A10336
+- expected_values:
+    Z4_TGT_AIR_MASS_FLOW: 97.2
+  response: 612F1056257A103CC
+- expected_values:
+    Z4_TGT_AIR_MASS_FLOW: 191.8
+  response: 612F1056257A1077E

@@ -1,0 +1,26 @@
+command_id: 6F1.612.225956|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_P_DIFF_EJECTOR_PMP: -3.4375
+  response: 612F105625956FC90
+- expected_values:
+    Z4_P_DIFF_EJECTOR_PMP: -3.20312
+  response: 612F105625956FCCC
+- expected_values:
+    Z4_P_DIFF_EJECTOR_PMP: -2.74219
+  response: 612F105625956FD42
+- expected_values:
+    Z4_P_DIFF_EJECTOR_PMP: -2.68359
+  response: 612F105625956FD51
+- expected_values:
+    Z4_P_DIFF_EJECTOR_PMP: -2.39844
+  response: 612F105625956FD9A
+- expected_values:
+    Z4_P_DIFF_EJECTOR_PMP: -2.02734
+  response: 612F105625956FDF9
+- expected_values:
+    Z4_P_DIFF_EJECTOR_PMP: -0.44141
+  response: 612F105625956FF8F
+- expected_values:
+    Z4_P_DIFF_EJECTOR_PMP: -0.09766
+  response: 612F105625956FFE7

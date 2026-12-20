@@ -1,0 +1,5 @@
+command_id: 6F1.612.225881|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_ACT_GEAR: 6
+  response: 612F10462588106

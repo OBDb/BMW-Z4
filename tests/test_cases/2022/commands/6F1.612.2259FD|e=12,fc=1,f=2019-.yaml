@@ -1,0 +1,26 @@
+command_id: 6F1.612.2259FD|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_TGT_IGN_ANG_TQ: 11.25
+  response: 612F1046259FD0F
+- expected_values:
+    Z4_TGT_IGN_ANG_TQ: 12.75
+  response: 612F1046259FD11
+- expected_values:
+    Z4_TGT_IGN_ANG_TQ: 15
+  response: 612F1046259FD14
+- expected_values:
+    Z4_TGT_IGN_ANG_TQ: 15.75
+  response: 612F1046259FD15
+- expected_values:
+    Z4_TGT_IGN_ANG_TQ: 16.5
+  response: 612F1046259FD16
+- expected_values:
+    Z4_TGT_IGN_ANG_TQ: 28.5
+  response: 612F1046259FD26
+- expected_values:
+    Z4_TGT_IGN_ANG_TQ: 31.5
+  response: 612F1046259FD2A
+- expected_values:
+    Z4_TGT_IGN_ANG_TQ: 33.75
+  response: 612F1046259FD2D

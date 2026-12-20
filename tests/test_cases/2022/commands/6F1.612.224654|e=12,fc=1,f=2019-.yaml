@@ -1,0 +1,29 @@
+command_id: 6F1.612.224654|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_RAW_ELEC_WASTEGATE: 2.11816
+  response: 612F1056246540879
+- expected_values:
+    Z4_RAW_ELEC_WASTEGATE: 2.23535
+  response: 612F10562465408F1
+- expected_values:
+    Z4_RAW_ELEC_WASTEGATE: 2.25
+  response: 612F1056246540900
+- expected_values:
+    Z4_RAW_ELEC_WASTEGATE: 2.29395
+  response: 612F105624654092D
+- expected_values:
+    Z4_RAW_ELEC_WASTEGATE: 2.31641
+  response: 612F1056246540944
+- expected_values:
+    Z4_RAW_ELEC_WASTEGATE: 2.41113
+  response: 612F10562465409A5
+- expected_values:
+    Z4_RAW_ELEC_WASTEGATE: 2.43359
+  response: 612F10562465409BC
+- expected_values:
+    Z4_RAW_ELEC_WASTEGATE: 3.40137
+  response: 612F1056246540D9B
+- expected_values:
+    Z4_RAW_ELEC_WASTEGATE: 5.57812
+  response: 612F1056246541650

@@ -1,0 +1,26 @@
+command_id: 6F1.612.224617|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_REDUCED_TQ_ELEC: 40.8
+  response: 612F1056246170198
+- expected_values:
+    Z4_REDUCED_TQ_ELEC: 41.8
+  response: 612F10562461701A2
+- expected_values:
+    Z4_REDUCED_TQ_ELEC: 42.9
+  response: 612F10562461701AD
+- expected_values:
+    Z4_REDUCED_TQ_ELEC: 44
+  response: 612F10562461701B8
+- expected_values:
+    Z4_REDUCED_TQ_ELEC: 45.1
+  response: 612F10562461701C3
+- expected_values:
+    Z4_REDUCED_TQ_ELEC: 54.7
+  response: 612F1056246170223
+- expected_values:
+    Z4_REDUCED_TQ_ELEC: 63.3
+  response: 612F1056246170279
+- expected_values:
+    Z4_REDUCED_TQ_ELEC: 77.3
+  response: 612F1056246170305
