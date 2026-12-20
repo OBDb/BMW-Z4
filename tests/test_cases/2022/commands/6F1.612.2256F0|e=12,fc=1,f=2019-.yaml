@@ -1,0 +1,11 @@
+command_id: 6F1.612.2256F0|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_ST_CHG_ENERGY: 96
+  response: 612F1046256F060
+- expected_values:
+    Z4_ST_CHG_ENERGY: 97
+  response: 612F1046256F061
+- expected_values:
+    Z4_ST_CHG_ENERGY: 98
+  response: 612F1046256F062

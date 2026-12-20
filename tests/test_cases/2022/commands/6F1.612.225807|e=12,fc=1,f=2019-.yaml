@@ -1,0 +1,5 @@
+command_id: 6F1.612.225807|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_LAMBDA_CTRL_ADPT_1: 0.98413
+  response: 612F1056258077DF7

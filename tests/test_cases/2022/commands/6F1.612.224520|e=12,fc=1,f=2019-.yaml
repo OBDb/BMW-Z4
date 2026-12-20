@@ -1,0 +1,26 @@
+command_id: 6F1.612.224520|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_EFFECTIVE_ENG_POWER: 0
+  response: 612F1056245200000
+- expected_values:
+    Z4_EFFECTIVE_ENG_POWER: 1.93787
+  response: 612F105624520007F
+- expected_values:
+    Z4_EFFECTIVE_ENG_POWER: 2.50244
+  response: 612F10562452000A4
+- expected_values:
+    Z4_EFFECTIVE_ENG_POWER: 15.31982
+  response: 612F10562452003EC
+- expected_values:
+    Z4_EFFECTIVE_ENG_POWER: 18.37158
+  response: 612F10562452004B4
+- expected_values:
+    Z4_EFFECTIVE_ENG_POWER: 21.68274
+  response: 612F105624520058D
+- expected_values:
+    Z4_EFFECTIVE_ENG_POWER: 29.7699
+  response: 612F105624520079F
+- expected_values:
+    Z4_EFFECTIVE_ENG_POWER: 39.30664
+  response: 612F1056245200A10

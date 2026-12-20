@@ -1,0 +1,29 @@
+command_id: 6F1.612.224AEC|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_ENG_T_98_112_DEGREES: 87.4115
+  response: 612F105624AECDFC6
+- expected_values:
+    Z4_ENG_T_98_112_DEGREES: 87.41302
+  response: 612F105624AECDFC7
+- expected_values:
+    Z4_ENG_T_98_112_DEGREES: 87.41455
+  response: 612F105624AECDFC8
+- expected_values:
+    Z4_ENG_T_98_112_DEGREES: 87.41608
+  response: 612F105624AECDFC9
+- expected_values:
+    Z4_ENG_T_98_112_DEGREES: 87.4176
+  response: 612F105624AECDFCA
+- expected_values:
+    Z4_ENG_T_98_112_DEGREES: 87.42218
+  response: 612F105624AECDFCD
+- expected_values:
+    Z4_ENG_T_98_112_DEGREES: 87.42523
+  response: 612F105624AECDFCF
+- expected_values:
+    Z4_ENG_T_98_112_DEGREES: 87.42828
+  response: 612F105624AECDFD1
+- expected_values:
+    Z4_ENG_T_98_112_DEGREES: 87.43134
+  response: 612F105624AECDFD3

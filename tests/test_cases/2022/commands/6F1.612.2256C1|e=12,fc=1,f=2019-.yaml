@@ -1,0 +1,17 @@
+command_id: 6F1.612.2256C1|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_TGT_RAIL_P_CTRL_56C1: 135.04
+  response: 612F1056256C11A60
+- expected_values:
+    Z4_TGT_RAIL_P_CTRL_56C1: 135.94
+  response: 612F1056256C11A8D
+- expected_values:
+    Z4_TGT_RAIL_P_CTRL_56C1: 298.08
+  response: 612F1056256C13A38
+- expected_values:
+    Z4_TGT_RAIL_P_CTRL_56C1: 343.84
+  response: 612F1056256C14328
+- expected_values:
+    Z4_TGT_RAIL_P_CTRL_56C1: 350
+  response: 612F1056256C1445C

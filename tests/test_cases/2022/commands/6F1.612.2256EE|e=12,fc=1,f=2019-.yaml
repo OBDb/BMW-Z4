@@ -1,0 +1,29 @@
+command_id: 6F1.612.2256EE|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_CURRENT_ENERGY: 6.25
+  response: 612F1056256EE007D
+- expected_values:
+    Z4_CURRENT_ENERGY: -7.5
+  response: 612F1056256EEFF6A
+- expected_values:
+    Z4_CURRENT_ENERGY: -7.1
+  response: 612F1056256EEFF72
+- expected_values:
+    Z4_CURRENT_ENERGY: -3.4
+  response: 612F1056256EEFFBC
+- expected_values:
+    Z4_CURRENT_ENERGY: -3.15
+  response: 612F1056256EEFFC1
+- expected_values:
+    Z4_CURRENT_ENERGY: -2.9
+  response: 612F1056256EEFFC6
+- expected_values:
+    Z4_CURRENT_ENERGY: -2.75
+  response: 612F1056256EEFFC9
+- expected_values:
+    Z4_CURRENT_ENERGY: -2.05
+  response: 612F1056256EEFFD7
+- expected_values:
+    Z4_CURRENT_ENERGY: -1.15
+  response: 612F1056256EEFFE9

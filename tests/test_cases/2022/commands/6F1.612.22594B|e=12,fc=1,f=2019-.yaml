@@ -1,0 +1,26 @@
+command_id: 6F1.612.22594B|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_FUEL_PMP_CTRL_DUTY: 35.79
+  response: 612F10562594B0DFB
+- expected_values:
+    Z4_FUEL_PMP_CTRL_DUTY: 37.48
+  response: 612F10562594B0EA4
+- expected_values:
+    Z4_FUEL_PMP_CTRL_DUTY: 39.2
+  response: 612F10562594B0F50
+- expected_values:
+    Z4_FUEL_PMP_CTRL_DUTY: 41.19
+  response: 612F10562594B1017
+- expected_values:
+    Z4_FUEL_PMP_CTRL_DUTY: 41.33
+  response: 612F10562594B1025
+- expected_values:
+    Z4_FUEL_PMP_CTRL_DUTY: 42.42
+  response: 612F10562594B1092
+- expected_values:
+    Z4_FUEL_PMP_CTRL_DUTY: 44.02
+  response: 612F10562594B1132
+- expected_values:
+    Z4_FUEL_PMP_CTRL_DUTY: 44.17
+  response: 612F10562594B1141

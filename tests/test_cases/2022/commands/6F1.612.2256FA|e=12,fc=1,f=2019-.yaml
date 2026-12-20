@@ -1,0 +1,29 @@
+command_id: 6F1.612.2256FA|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_MAX_PERMISSIBLE_VEH: 0.023
+  response: 612F1056256FA0017
+- expected_values:
+    Z4_MAX_PERMISSIBLE_VEH: 0.396
+  response: 612F1056256FA018C
+- expected_values:
+    Z4_MAX_PERMISSIBLE_VEH: 0.515
+  response: 612F1056256FA0203
+- expected_values:
+    Z4_MAX_PERMISSIBLE_VEH: 0.697
+  response: 612F1056256FA02B9
+- expected_values:
+    Z4_MAX_PERMISSIBLE_VEH: 0.801
+  response: 612F1056256FA0321
+- expected_values:
+    Z4_MAX_PERMISSIBLE_VEH: 0.9
+  response: 612F1056256FA0384
+- expected_values:
+    Z4_MAX_PERMISSIBLE_VEH: 1.505
+  response: 612F1056256FA05E1
+- expected_values:
+    Z4_MAX_PERMISSIBLE_VEH: 2.214
+  response: 612F1056256FA08A6
+- expected_values:
+    Z4_MAX_PERMISSIBLE_VEH: 2.44
+  response: 612F1056256FA0988

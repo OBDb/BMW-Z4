@@ -1,0 +1,29 @@
+command_id: 6F1.612.225531|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_COORDINATED_TGT_TQ: 40
+  response: 612F1056255310028
+- expected_values:
+    Z4_COORDINATED_TGT_TQ: 157
+  response: 612F105625531009D
+- expected_values:
+    Z4_COORDINATED_TGT_TQ: 212
+  response: 612F10562553100D4
+- expected_values:
+    Z4_COORDINATED_TGT_TQ: 241
+  response: 612F10562553100F1
+- expected_values:
+    Z4_COORDINATED_TGT_TQ: 506
+  response: 612F10562553101FA
+- expected_values:
+    Z4_COORDINATED_TGT_TQ: 1405
+  response: 612F105625531057D
+- expected_values:
+    Z4_COORDINATED_TGT_TQ: 1507
+  response: 612F10562553105E3
+- expected_values:
+    Z4_COORDINATED_TGT_TQ: -50
+  response: 612F105625531FFCE
+- expected_values:
+    Z4_COORDINATED_TGT_TQ: -32
+  response: 612F105625531FFE0

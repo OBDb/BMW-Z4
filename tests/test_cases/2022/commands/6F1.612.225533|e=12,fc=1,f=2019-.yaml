@@ -1,0 +1,29 @@
+command_id: 6F1.612.225533|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_ACCEL_SECONDARY_AXIS: 0.013
+  response: 612F105625533000D
+- expected_values:
+    Z4_ACCEL_SECONDARY_AXIS: 0.167
+  response: 612F10562553300A7
+- expected_values:
+    Z4_ACCEL_SECONDARY_AXIS: 0.353
+  response: 612F1056255330161
+- expected_values:
+    Z4_ACCEL_SECONDARY_AXIS: 1.521
+  response: 612F10562553305F1
+- expected_values:
+    Z4_ACCEL_SECONDARY_AXIS: 2.127
+  response: 612F105625533084F
+- expected_values:
+    Z4_ACCEL_SECONDARY_AXIS: -1.418
+  response: 612F105625533FA76
+- expected_values:
+    Z4_ACCEL_SECONDARY_AXIS: -0.735
+  response: 612F105625533FD21
+- expected_values:
+    Z4_ACCEL_SECONDARY_AXIS: -0.401
+  response: 612F105625533FE6F
+- expected_values:
+    Z4_ACCEL_SECONDARY_AXIS: -0.005
+  response: 612F105625533FFFB

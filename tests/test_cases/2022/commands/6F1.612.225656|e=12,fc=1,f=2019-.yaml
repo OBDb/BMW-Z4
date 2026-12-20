@@ -1,0 +1,29 @@
+command_id: 6F1.612.225656|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_FUEL_VOLUME_FLOW: 0
+  response: 612F1056256560000
+- expected_values:
+    Z4_FUEL_VOLUME_FLOW: 0.40051
+  response: 612F1056256560150
+- expected_values:
+    Z4_FUEL_VOLUME_FLOW: 0.70805
+  response: 612F1056256560252
+- expected_values:
+    Z4_FUEL_VOLUME_FLOW: 0.93453
+  response: 612F1056256560310
+- expected_values:
+    Z4_FUEL_VOLUME_FLOW: 1.2373
+  response: 612F105625656040E
+- expected_values:
+    Z4_FUEL_VOLUME_FLOW: 1.24206
+  response: 612F1056256560412
+- expected_values:
+    Z4_FUEL_VOLUME_FLOW: 2.08481
+  response: 612F10562565606D5
+- expected_values:
+    Z4_FUEL_VOLUME_FLOW: 3.10278
+  response: 612F1056256560A2B
+- expected_values:
+    Z4_FUEL_VOLUME_FLOW: 4.63569
+  response: 612F1056256560F31

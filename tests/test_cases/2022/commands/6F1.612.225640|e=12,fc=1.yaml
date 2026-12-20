@@ -1,0 +1,29 @@
+command_id: 6F1.612.225640|e=12,fc=1
+test_cases:
+- expected_values:
+    Z4_LAMBDA_PROBE: 0.94507
+  response: 612F1056256400F1F
+- expected_values:
+    Z4_LAMBDA_PROBE: 0.96021
+  response: 612F1056256400F5D
+- expected_values:
+    Z4_LAMBDA_PROBE: 0.99146
+  response: 612F1056256400FDD
+- expected_values:
+    Z4_LAMBDA_PROBE: 0.99756
+  response: 612F1056256400FF6
+- expected_values:
+    Z4_LAMBDA_PROBE: 0.99829
+  response: 612F1056256400FF9
+- expected_values:
+    Z4_LAMBDA_PROBE: 1.00513
+  response: 612F1056256401015
+- expected_values:
+    Z4_LAMBDA_PROBE: 1.03394
+  response: 612F105625640108B
+- expected_values:
+    Z4_LAMBDA_PROBE: 1.05029
+  response: 612F10562564010CE
+- expected_values:
+    Z4_LAMBDA_PROBE: 2
+  response: 612F105625640BC52

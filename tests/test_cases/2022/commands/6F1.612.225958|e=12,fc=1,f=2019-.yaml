@@ -1,0 +1,26 @@
+command_id: 6F1.612.225958|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_CYL_HEAD_T_RAW: 104.96
+  response: 612F1056259580EC5
+- expected_values:
+    Z4_CYL_HEAD_T_RAW: 109.26
+  response: 612F1056259580EF0
+- expected_values:
+    Z4_CYL_HEAD_T_RAW: 110.76
+  response: 612F1056259580EFF
+- expected_values:
+    Z4_CYL_HEAD_T_RAW: 111.86
+  response: 612F1056259580F0A
+- expected_values:
+    Z4_CYL_HEAD_T_RAW: 113.16
+  response: 612F1056259580F17
+- expected_values:
+    Z4_CYL_HEAD_T_RAW: 114.96
+  response: 612F1056259580F29
+- expected_values:
+    Z4_CYL_HEAD_T_RAW: 117.06
+  response: 612F1056259580F3E
+- expected_values:
+    Z4_CYL_HEAD_T_RAW: 126.16
+  response: 612F1056259580F99

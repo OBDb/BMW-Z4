@@ -1,0 +1,26 @@
+command_id: 6F1.612.225618|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_FILTERED_FUEL_FLOW: 3.04
+  response: 612F1056256180130
+- expected_values:
+    Z4_FILTERED_FUEL_FLOW: 3.19
+  response: 612F105625618013F
+- expected_values:
+    Z4_FILTERED_FUEL_FLOW: 3.82
+  response: 612F105625618017E
+- expected_values:
+    Z4_FILTERED_FUEL_FLOW: 3.91
+  response: 612F1056256180187
+- expected_values:
+    Z4_FILTERED_FUEL_FLOW: 4.41
+  response: 612F10562561801B9
+- expected_values:
+    Z4_FILTERED_FUEL_FLOW: 4.89
+  response: 612F10562561801E9
+- expected_values:
+    Z4_FILTERED_FUEL_FLOW: 5.07
+  response: 612F10562561801FB
+- expected_values:
+    Z4_FILTERED_FUEL_FLOW: 5.83
+  response: 612F1056256180247

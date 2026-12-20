@@ -1,0 +1,8 @@
+command_id: 6F1.612.225738|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_INT_MANIFOLD_P_DIFF: 0
+  response: 612F1056257380000
+- expected_values:
+    Z4_INT_MANIFOLD_P_DIFF: 0.53125
+  response: 612F1056257380088

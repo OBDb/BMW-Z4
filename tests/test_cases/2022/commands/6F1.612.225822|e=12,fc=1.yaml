@@ -1,0 +1,26 @@
+command_id: 6F1.612.225822|e=12,fc=1
+test_cases:
+- expected_values:
+    Z4_OIL_TEMP_V2: 84
+  response: 612F10462582290
+- expected_values:
+    Z4_OIL_TEMP_V2: 86
+  response: 612F10462582292
+- expected_values:
+    Z4_OIL_TEMP_V2: 92
+  response: 612F10462582298
+- expected_values:
+    Z4_OIL_TEMP_V2: 97
+  response: 612F1046258229D
+- expected_values:
+    Z4_OIL_TEMP_V2: 98
+  response: 612F1046258229E
+- expected_values:
+    Z4_OIL_TEMP_V2: 99
+  response: 612F1046258229F
+- expected_values:
+    Z4_OIL_TEMP_V2: 102
+  response: 612F104625822A2
+- expected_values:
+    Z4_OIL_TEMP_V2: 104
+  response: 612F104625822A4

@@ -1,0 +1,26 @@
+command_id: 6F1.612.22598A|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_OUTPUT_CURRENT_ELEC: 24
+  response: 612F10562598A00C0
+- expected_values:
+    Z4_OUTPUT_CURRENT_ELEC: 26.875
+  response: 612F10562598A00D7
+- expected_values:
+    Z4_OUTPUT_CURRENT_ELEC: 27
+  response: 612F10562598A00D8
+- expected_values:
+    Z4_OUTPUT_CURRENT_ELEC: 30.25
+  response: 612F10562598A00F2
+- expected_values:
+    Z4_OUTPUT_CURRENT_ELEC: 30.5
+  response: 612F10562598A00F4
+- expected_values:
+    Z4_OUTPUT_CURRENT_ELEC: 31.125
+  response: 612F10562598A00F9
+- expected_values:
+    Z4_OUTPUT_CURRENT_ELEC: 32.875
+  response: 612F10562598A0107
+- expected_values:
+    Z4_OUTPUT_CURRENT_ELEC: 35
+  response: 612F10562598A0118

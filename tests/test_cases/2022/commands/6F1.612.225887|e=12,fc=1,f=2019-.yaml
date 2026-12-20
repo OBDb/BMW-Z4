@@ -1,0 +1,26 @@
+command_id: 6F1.612.225887|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_UTILIZATION_MACHINE: 19.53
+  response: 612F1056258870F42
+- expected_values:
+    Z4_UTILIZATION_MACHINE: 22.195
+  response: 612F1056258871157
+- expected_values:
+    Z4_UTILIZATION_MACHINE: 22.44
+  response: 612F1056258871188
+- expected_values:
+    Z4_UTILIZATION_MACHINE: 22.595
+  response: 612F10562588711A7
+- expected_values:
+    Z4_UTILIZATION_MACHINE: 24.5
+  response: 612F1056258871324
+- expected_values:
+    Z4_UTILIZATION_MACHINE: 25.715
+  response: 612F1056258871417
+- expected_values:
+    Z4_UTILIZATION_MACHINE: 25.795
+  response: 612F1056258871427
+- expected_values:
+    Z4_UTILIZATION_MACHINE: 27.775
+  response: 612F10562588715B3

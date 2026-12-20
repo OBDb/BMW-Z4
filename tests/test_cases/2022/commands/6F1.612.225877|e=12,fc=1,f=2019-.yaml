@@ -1,0 +1,17 @@
+command_id: 6F1.612.225877|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_VARIABLE_VLV_TIM: 30
+  response: 612F105625877001E
+- expected_values:
+    Z4_VARIABLE_VLV_TIM: 60
+  response: 612F105625877003C
+- expected_values:
+    Z4_VARIABLE_VLV_TIM: 120
+  response: 612F1056258770078
+- expected_values:
+    Z4_VARIABLE_VLV_TIM: 240
+  response: 612F10562587700F0
+- expected_values:
+    Z4_VARIABLE_VLV_TIM: 330
+  response: 612F105625877014A

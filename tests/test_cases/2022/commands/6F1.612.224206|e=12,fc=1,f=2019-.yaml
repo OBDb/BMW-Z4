@@ -1,0 +1,29 @@
+command_id: 6F1.612.224206|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_MASS_FLOW_THROUGH_1: 9.46875
+  response: 612F105624206012F
+- expected_values:
+    Z4_MASS_FLOW_THROUGH_1: 12.21875
+  response: 612F1056242060187
+- expected_values:
+    Z4_MASS_FLOW_THROUGH_1: 29.8125
+  response: 612F10562420603BA
+- expected_values:
+    Z4_MASS_FLOW_THROUGH_1: 31.78125
+  response: 612F10562420603F9
+- expected_values:
+    Z4_MASS_FLOW_THROUGH_1: 34.1875
+  response: 612F1056242060446
+- expected_values:
+    Z4_MASS_FLOW_THROUGH_1: 38.125
+  response: 612F10562420604C4
+- expected_values:
+    Z4_MASS_FLOW_THROUGH_1: 39.34375
+  response: 612F10562420604EB
+- expected_values:
+    Z4_MASS_FLOW_THROUGH_1: 63.6875
+  response: 612F10562420607F6
+- expected_values:
+    Z4_MASS_FLOW_THROUGH_1: 165.0625
+  response: 612F10562420614A2

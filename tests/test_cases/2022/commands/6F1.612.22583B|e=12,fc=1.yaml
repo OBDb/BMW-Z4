@@ -1,0 +1,11 @@
+command_id: 6F1.612.22583B|e=12,fc=1
+test_cases:
+- expected_values:
+    Z4_FUEL_TANK2: 26
+  response: 612F10462583B1A
+- expected_values:
+    Z4_FUEL_TANK2: 27
+  response: 612F10462583B1B
+- expected_values:
+    Z4_FUEL_TANK2: 28
+  response: 612F10462583B1C

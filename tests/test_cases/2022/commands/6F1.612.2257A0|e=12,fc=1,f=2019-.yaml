@@ -1,0 +1,26 @@
+command_id: 6F1.612.2257A0|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_REFERENCE_TQ_MIS: 11.01532
+  response: 612F1056257A01C33
+- expected_values:
+    Z4_REFERENCE_TQ_MIS: 14.63928
+  response: 612F1056257A0257A
+- expected_values:
+    Z4_REFERENCE_TQ_MIS: 16.08124
+  response: 612F1056257A0292B
+- expected_values:
+    Z4_REFERENCE_TQ_MIS: 16.13007
+  response: 612F1056257A0294B
+- expected_values:
+    Z4_REFERENCE_TQ_MIS: 27.21252
+  response: 612F1056257A045AA
+- expected_values:
+    Z4_REFERENCE_TQ_MIS: 28.52325
+  response: 612F1056257A04905
+- expected_values:
+    Z4_REFERENCE_TQ_MIS: 29.29382
+  response: 612F1056257A04AFE
+- expected_values:
+    Z4_REFERENCE_TQ_MIS: 35.93292
+  response: 612F1056257A05BFD

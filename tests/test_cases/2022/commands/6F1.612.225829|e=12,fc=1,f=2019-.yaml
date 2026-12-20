@@ -1,0 +1,23 @@
+command_id: 6F1.612.225829|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_NORM_HEATER_OUTPUT: 0.86
+  response: 612F10462582956
+- expected_values:
+    Z4_NORM_HEATER_OUTPUT: 0.88
+  response: 612F10462582958
+- expected_values:
+    Z4_NORM_HEATER_OUTPUT: 0.92
+  response: 612F1046258295C
+- expected_values:
+    Z4_NORM_HEATER_OUTPUT: 0.95
+  response: 612F1046258295F
+- expected_values:
+    Z4_NORM_HEATER_OUTPUT: 0.96
+  response: 612F10462582960
+- expected_values:
+    Z4_NORM_HEATER_OUTPUT: 0.99
+  response: 612F10462582963
+- expected_values:
+    Z4_NORM_HEATER_OUTPUT: 1.01
+  response: 612F10462582965

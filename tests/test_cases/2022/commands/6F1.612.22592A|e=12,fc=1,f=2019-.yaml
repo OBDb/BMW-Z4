@@ -1,0 +1,26 @@
+command_id: 6F1.612.22592A|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_RPM_HIRES: 1133
+  response: 612F10562592A08DA
+- expected_values:
+    Z4_RPM_HIRES: 1252.5
+  response: 612F10562592A09C9
+- expected_values:
+    Z4_RPM_HIRES: 1312.5
+  response: 612F10562592A0A41
+- expected_values:
+    Z4_RPM_HIRES: 1391
+  response: 612F10562592A0ADE
+- expected_values:
+    Z4_RPM_HIRES: 1392
+  response: 612F10562592A0AE0
+- expected_values:
+    Z4_RPM_HIRES: 1601
+  response: 612F10562592A0C82
+- expected_values:
+    Z4_RPM_HIRES: 1640.5
+  response: 612F10562592A0CD1
+- expected_values:
+    Z4_RPM_HIRES: 1899.5
+  response: 612F10562592A0ED7

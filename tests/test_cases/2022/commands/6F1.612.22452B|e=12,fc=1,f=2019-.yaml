@@ -1,0 +1,29 @@
+command_id: 6F1.612.22452B|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_TGT_INT_SPREAD: 58.3
+  response: 612F10562452B0247
+- expected_values:
+    Z4_TGT_INT_SPREAD: 64.7
+  response: 612F10562452B0287
+- expected_values:
+    Z4_TGT_INT_SPREAD: 64.8
+  response: 612F10562452B0288
+- expected_values:
+    Z4_TGT_INT_SPREAD: 65.7
+  response: 612F10562452B0291
+- expected_values:
+    Z4_TGT_INT_SPREAD: 74.4
+  response: 612F10562452B02E8
+- expected_values:
+    Z4_TGT_INT_SPREAD: 78.5
+  response: 612F10562452B0311
+- expected_values:
+    Z4_TGT_INT_SPREAD: 92
+  response: 612F10562452B0398
+- expected_values:
+    Z4_TGT_INT_SPREAD: 110.4
+  response: 612F10562452B0450
+- expected_values:
+    Z4_TGT_INT_SPREAD: 114.3
+  response: 612F10562452B0477

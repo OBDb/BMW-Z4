@@ -1,0 +1,26 @@
+command_id: 6F1.612.225960|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_ACT_STROKE_ADJ: 0.505
+  response: 612F10562596001F9
+- expected_values:
+    Z4_ACT_STROKE_ADJ: 0.577
+  response: 612F1056259600241
+- expected_values:
+    Z4_ACT_STROKE_ADJ: 0.736
+  response: 612F10562596002E0
+- expected_values:
+    Z4_ACT_STROKE_ADJ: 0.881
+  response: 612F1056259600371
+- expected_values:
+    Z4_ACT_STROKE_ADJ: 1.281
+  response: 612F1056259600501
+- expected_values:
+    Z4_ACT_STROKE_ADJ: 4.299
+  response: 612F10562596010CB
+- expected_values:
+    Z4_ACT_STROKE_ADJ: 5.774
+  response: 612F105625960168E
+- expected_values:
+    Z4_ACT_STROKE_ADJ: 6.546
+  response: 612F1056259601992

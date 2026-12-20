@@ -1,0 +1,26 @@
+command_id: 6F1.612.22551A|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_MODEL_CALC_MAX_IAT: 71.36
+  response: 612F10562551A0D75
+- expected_values:
+    Z4_MODEL_CALC_MAX_IAT: 76.86
+  response: 612F10562551A0DAC
+- expected_values:
+    Z4_MODEL_CALC_MAX_IAT: 77.36
+  response: 612F10562551A0DB1
+- expected_values:
+    Z4_MODEL_CALC_MAX_IAT: 80.06
+  response: 612F10562551A0DCC
+- expected_values:
+    Z4_MODEL_CALC_MAX_IAT: 82.16
+  response: 612F10562551A0DE1
+- expected_values:
+    Z4_MODEL_CALC_MAX_IAT: 82.26
+  response: 612F10562551A0DE2
+- expected_values:
+    Z4_MODEL_CALC_MAX_IAT: 82.96
+  response: 612F10562551A0DE9
+- expected_values:
+    Z4_MODEL_CALC_MAX_IAT: 84.16
+  response: 612F10562551A0DF5

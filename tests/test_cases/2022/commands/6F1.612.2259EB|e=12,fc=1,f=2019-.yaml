@@ -1,0 +1,26 @@
+command_id: 6F1.612.2259EB|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_VSS_AXLE_OR_CENTER: 21.53125
+  response: 612F1056259EB0AC4
+- expected_values:
+    Z4_VSS_AXLE_OR_CENTER: 29.09375
+  response: 612F1056259EB0E8C
+- expected_values:
+    Z4_VSS_AXLE_OR_CENTER: 66.3125
+  response: 612F1056259EB2128
+- expected_values:
+    Z4_VSS_AXLE_OR_CENTER: 76.1875
+  response: 612F1056259EB2618
+- expected_values:
+    Z4_VSS_AXLE_OR_CENTER: 84.53125
+  response: 612F1056259EB2A44
+- expected_values:
+    Z4_VSS_AXLE_OR_CENTER: 84.75
+  response: 612F1056259EB2A60
+- expected_values:
+    Z4_VSS_AXLE_OR_CENTER: 87.1875
+  response: 612F1056259EB2B98
+- expected_values:
+    Z4_VSS_AXLE_OR_CENTER: 116.0625
+  response: 612F1056259EB3A08

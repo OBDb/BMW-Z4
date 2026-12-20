@@ -1,0 +1,26 @@
+command_id: 6F1.612.2257D0|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_FILTERED_P_DIFF: 6.64453
+  response: 612F1056257D006A5
+- expected_values:
+    Z4_FILTERED_P_DIFF: 8.40234
+  response: 612F1056257D00867
+- expected_values:
+    Z4_FILTERED_P_DIFF: 8.875
+  response: 612F1056257D008E0
+- expected_values:
+    Z4_FILTERED_P_DIFF: 10.4375
+  response: 612F1056257D00A70
+- expected_values:
+    Z4_FILTERED_P_DIFF: -34.39453
+  response: 612F1056257D0DD9B
+- expected_values:
+    Z4_FILTERED_P_DIFF: -21.54688
+  response: 612F1056257D0EA74
+- expected_values:
+    Z4_FILTERED_P_DIFF: -12.25391
+  response: 612F1056257D0F3BF
+- expected_values:
+    Z4_FILTERED_P_DIFF: -9.59766
+  response: 612F1056257D0F667

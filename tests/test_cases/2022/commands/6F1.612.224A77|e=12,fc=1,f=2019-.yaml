@@ -1,0 +1,29 @@
+command_id: 6F1.612.224A77|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_OUTPUT_DUTY_TANK: 0
+  response: 612F105624A770000
+- expected_values:
+    Z4_OUTPUT_DUTY_TANK: 21.20972
+  response: 612F105624A77364C
+- expected_values:
+    Z4_OUTPUT_DUTY_TANK: 44.69147
+  response: 612F105624A777269
+- expected_values:
+    Z4_OUTPUT_DUTY_TANK: 45.29877
+  response: 612F105624A7773F7
+- expected_values:
+    Z4_OUTPUT_DUTY_TANK: 47.25952
+  response: 612F105624A7778FC
+- expected_values:
+    Z4_OUTPUT_DUTY_TANK: 56.23169
+  response: 612F105624A778FF4
+- expected_values:
+    Z4_OUTPUT_DUTY_TANK: 98.52448
+  response: 612F105624A77FC39
+- expected_values:
+    Z4_OUTPUT_DUTY_TANK: 99.19891
+  response: 612F105624A77FDF3
+- expected_values:
+    Z4_OUTPUT_DUTY_TANK: 99.99
+  response: 612F105624A77FFFF

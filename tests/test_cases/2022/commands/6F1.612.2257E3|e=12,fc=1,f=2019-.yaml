@@ -1,0 +1,26 @@
+command_id: 6F1.612.2257E3|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_TIME_SINCE_LAST: 277
+  response: 612F1056257E30115
+- expected_values:
+    Z4_TIME_SINCE_LAST: 278
+  response: 612F1056257E30116
+- expected_values:
+    Z4_TIME_SINCE_LAST: 279
+  response: 612F1056257E30117
+- expected_values:
+    Z4_TIME_SINCE_LAST: 280
+  response: 612F1056257E30118
+- expected_values:
+    Z4_TIME_SINCE_LAST: 282
+  response: 612F1056257E3011A
+- expected_values:
+    Z4_TIME_SINCE_LAST: 285
+  response: 612F1056257E3011D
+- expected_values:
+    Z4_TIME_SINCE_LAST: 287
+  response: 612F1056257E3011F
+- expected_values:
+    Z4_TIME_SINCE_LAST: 290
+  response: 612F1056257E30122

@@ -1,0 +1,26 @@
+command_id: 6F1.612.2257C1|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_BOOST_P_SENS: 164.425
+  response: 612F1056257C13362
+- expected_values:
+    Z4_BOOST_P_SENS: 165.3875
+  response: 612F1056257C133AF
+- expected_values:
+    Z4_BOOST_P_SENS: 167.825
+  response: 612F1056257C13472
+- expected_values:
+    Z4_BOOST_P_SENS: 172.1375
+  response: 612F1056257C135CB
+- expected_values:
+    Z4_BOOST_P_SENS: 182.225
+  response: 612F1056257C138F2
+- expected_values:
+    Z4_BOOST_P_SENS: 185.3875
+  response: 612F1056257C139EF
+- expected_values:
+    Z4_BOOST_P_SENS: 205.3875
+  response: 612F1056257C1402F
+- expected_values:
+    Z4_BOOST_P_SENS: 228.45
+  response: 612F1056257C14764

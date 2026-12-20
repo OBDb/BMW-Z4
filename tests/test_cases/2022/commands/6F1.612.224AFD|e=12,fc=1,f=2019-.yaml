@@ -1,0 +1,29 @@
+command_id: 6F1.612.224AFD|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_AAT_30_39_DEGREES: 69.66705
+  response: 612F105624AFDB259
+- expected_values:
+    Z4_AAT_30_39_DEGREES: 69.68842
+  response: 612F105624AFDB267
+- expected_values:
+    Z4_AAT_30_39_DEGREES: 69.70673
+  response: 612F105624AFDB273
+- expected_values:
+    Z4_AAT_30_39_DEGREES: 69.72504
+  response: 612F105624AFDB27F
+- expected_values:
+    Z4_AAT_30_39_DEGREES: 69.74487
+  response: 612F105624AFDB28C
+- expected_values:
+    Z4_AAT_30_39_DEGREES: 69.76013
+  response: 612F105624AFDB296
+- expected_values:
+    Z4_AAT_30_39_DEGREES: 69.76929
+  response: 612F105624AFDB29C
+- expected_values:
+    Z4_AAT_30_39_DEGREES: 69.77539
+  response: 612F105624AFDB2A0
+- expected_values:
+    Z4_AAT_30_39_DEGREES: 69.78302
+  response: 612F105624AFDB2A5

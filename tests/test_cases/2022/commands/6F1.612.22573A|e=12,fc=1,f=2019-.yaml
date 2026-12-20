@@ -1,0 +1,26 @@
+command_id: 6F1.612.22573A|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_TGT_INT_MANIFOLD_P: 7.97266
+  response: 612F10562573A07F9
+- expected_values:
+    Z4_TGT_INT_MANIFOLD_P: 8.35938
+  response: 612F10562573A085C
+- expected_values:
+    Z4_TGT_INT_MANIFOLD_P: 8.91016
+  response: 612F10562573A08E9
+- expected_values:
+    Z4_TGT_INT_MANIFOLD_P: 9.53516
+  response: 612F10562573A0989
+- expected_values:
+    Z4_TGT_INT_MANIFOLD_P: 9.98438
+  response: 612F10562573A09FC
+- expected_values:
+    Z4_TGT_INT_MANIFOLD_P: -17.0625
+  response: 612F10562573AEEF0
+- expected_values:
+    Z4_TGT_INT_MANIFOLD_P: -8.71094
+  response: 612F10562573AF74A
+- expected_values:
+    Z4_TGT_INT_MANIFOLD_P: -4.08594
+  response: 612F10562573AFBEA

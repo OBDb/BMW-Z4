@@ -1,0 +1,17 @@
+command_id: 6F1.612.225516|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_MAX_ENG_T_REACHED: 87.56
+  response: 612F1056255160E17
+- expected_values:
+    Z4_MAX_ENG_T_REACHED: 96.76
+  response: 612F1056255160E73
+- expected_values:
+    Z4_MAX_ENG_T_REACHED: 98.06
+  response: 612F1056255160E80
+- expected_values:
+    Z4_MAX_ENG_T_REACHED: 105.16
+  response: 612F1056255160EC7
+- expected_values:
+    Z4_MAX_ENG_T_REACHED: 107.76
+  response: 612F1056255160EE1

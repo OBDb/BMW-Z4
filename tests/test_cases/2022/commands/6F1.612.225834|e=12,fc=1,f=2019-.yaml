@@ -1,0 +1,23 @@
+command_id: 6F1.612.225834|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_AMBIENT_P_SENS: 98.81641
+  response: 612F10562583462D1
+- expected_values:
+    Z4_AMBIENT_P_SENS: 98.85156
+  response: 612F10562583462DA
+- expected_values:
+    Z4_AMBIENT_P_SENS: 98.87109
+  response: 612F10562583462DF
+- expected_values:
+    Z4_AMBIENT_P_SENS: 98.94922
+  response: 612F10562583462F3
+- expected_values:
+    Z4_AMBIENT_P_SENS: 98.98828
+  response: 612F10562583462FD
+- expected_values:
+    Z4_AMBIENT_P_SENS: 99.08594
+  response: 612F1056258346316
+- expected_values:
+    Z4_AMBIENT_P_SENS: 99.22266
+  response: 612F1056258346339

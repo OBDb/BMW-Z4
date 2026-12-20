@@ -1,0 +1,26 @@
+command_id: 6F1.612.225896|e=12,fc=1
+test_cases:
+- expected_values:
+    Z4_EGT_BEHIND_CAT: 508.75
+  response: 612F1056258961E8B
+- expected_values:
+    Z4_EGT_BEHIND_CAT: 512.85
+  response: 612F1056258961EB4
+- expected_values:
+    Z4_EGT_BEHIND_CAT: 561.85
+  response: 612F105625896209E
+- expected_values:
+    Z4_EGT_BEHIND_CAT: 564.15
+  response: 612F10562589620B5
+- expected_values:
+    Z4_EGT_BEHIND_CAT: 603.65
+  response: 612F1056258962240
+- expected_values:
+    Z4_EGT_BEHIND_CAT: 613.85
+  response: 612F10562589622A6
+- expected_values:
+    Z4_EGT_BEHIND_CAT: 658.95
+  response: 612F1056258962469
+- expected_values:
+    Z4_EGT_BEHIND_CAT: 660.75
+  response: 612F105625896247B

@@ -1,0 +1,26 @@
+command_id: 6F1.612.2258E6|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    Z4_FILTERED_SPARK_2: 1.387
+  response: 612F1056258E6056B
+- expected_values:
+    Z4_FILTERED_SPARK_2: 1.523
+  response: 612F1056258E605F3
+- expected_values:
+    Z4_FILTERED_SPARK_2: 1.881
+  response: 612F1056258E60759
+- expected_values:
+    Z4_FILTERED_SPARK_2: 2.349
+  response: 612F1056258E6092D
+- expected_values:
+    Z4_FILTERED_SPARK_2: 2.429
+  response: 612F1056258E6097D
+- expected_values:
+    Z4_FILTERED_SPARK_2: 2.599
+  response: 612F1056258E60A27
+- expected_values:
+    Z4_FILTERED_SPARK_2: 2.734
+  response: 612F1056258E60AAE
+- expected_values:
+    Z4_FILTERED_SPARK_2: 3.045
+  response: 612F1056258E60BE5
